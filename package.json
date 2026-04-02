@@ -1,0 +1,8 @@
+{
+  "name": "cartera-especulativa",
+  "version": "1.0.0",
+  "description": "Dashboard de inversiones especulativas",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
